@@ -8,11 +8,11 @@ on:
       - 'mkdocs/**'
       - 'docs/**'
       - '.github/workflows/docs-site.yml'
-  # pull_request:
-  #   paths:
-  #     - 'mkdocs/**'
-  #     - 'docs/**'
-  #     - '.github/workflows/docs-site.yml'
+  pull_request:
+    paths:
+      - 'mkdocs/**'
+      - 'docs/**'
+      - '.github/workflows/docs-site.yml'
 
 permissions:
   contents: read
